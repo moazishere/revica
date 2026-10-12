@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Revica — Built to be remembered</title>
+  <meta name="description" content="Revica is a web and AI studio in Damascus building brand-led websites and AI agents for companies across the Levant and the Gulf." />
+  <meta name="theme-color" content="#0E0E12" />
+  <link rel="icon" type="image/webp" href="assets/logo.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" aria-label="Revica home">
+      <img src="assets/logo.webp" alt="" width="34" height="36" />
+      <span>REVICA</span>
+    </a>
+    <p class="nav__chapter mono" aria-live="polite"><span id="chapterNum">00</span> — <span id="chapterName">Portfolio 2026</span></p>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#ai">AI</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="btn btn--lime">Start a project <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-chapter="00" data-name="Portfolio 2026">
+      <div class="hero__copy">
+        <p class="eyebrow mono lime">Portfolio — 2026 · Damascus</p>
+        <h1 class="hero__title serif">
+          <span class="line">Built to be</span>
+          <span class="line italic" id="remembered" aria-label="remembered.">remembered.</span>
+        </h1>
+        <p class="hero__lede">A web and AI studio turning ideas into digital experiences — for brands across the Levant and the Gulf.</p>
+        <div class="hero__ctas">
+          <a href="#contact" class="btn btn--cream">Start a project <span aria-hidden="true">↗</span></a>
+          <a href="#work" class="btn btn--ghost">See selected work</a>
+        </div>
+      </div>
+
+      <div class="hero__art" id="heroArt">
+        <div class="hero__frame" id="heroFrame">
+          <img src="assets/collage.webp" alt="Collage artwork: a figure leaping past city towers beside a portrait of a woman wearing headphones" />
+        </div>
+        <figure class="hero__card hero__card--a"><img src="assets/statue.webp" alt="" /></figure>
+        <figure class="hero__card hero__card--b"><img src="assets/growth.webp" alt="" /></figure>
+        <!-- draggable verb stickers; positions are remembered per visitor -->
+        <div class="stickers" id="stickers" aria-label="Draggable verbs">
+          <button class="sticker" data-id="brand"    style="--x:4%;  --y:6%;  --r:-6deg">Brand <span>↗</span></button>
+          <button class="sticker" data-id="design"   style="--x:62%; --y:-3%; --r:4deg">Design <span>↗</span></button>
+          <button class="sticker" data-id="build"    style="--x:-5%; --y:40%; --r:3deg">Build <span>↗</span></button>
+          <button class="sticker" data-id="launch"   style="--x:68%; --y:46%; --r:-3deg">Launch <span>↗</span></button>
+          <button class="sticker" data-id="scale"    style="--x:36%; --y:70%; --r:-2deg">Scale <span>↗</span></button>
+          <button class="sticker" data-id="remember" style="--x:56%; --y:92%; --r:5deg">Remember <span>↗</span></button>
+        </div>
+        <p class="hero__hint mono">
+          <span>Drag the verbs. We'll remember where you leave them.</span>
+          <button type="button" id="resetStickers" class="link-btn">Reset</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee">
+        <span>Brand ↗</span><span class="ar">علامة</span>
+        <span>Design ↗</span><span class="ar">تصميم</span>
+        <span>Build ↗</span><span class="ar">بناء</span>
+        <span>Launch ↗</span><span class="ar">إطلاق</span>
+        <span>Scale ↗</span><span class="ar">توسّع</span>
+        <span>Remember ↗</span><span class="ar">تذكّر</span>
+      </div>
+    </div>
+
+    <!-- ============ 01 WHO WE ARE ============ -->
+    <section class="section section--cream about" id="about" data-chapter="01" data-name="Who we are">
+      <div class="container about__grid">
+        <div class="about__copy reveal">
+          <p class="eyebrow mono blue">01 — Who we are</p>
+          <h2 class="h2 serif">We turn ideas into <em>digital experiences.</em></h2>
+          <p class="body-lg">Revica is a design and engineering studio based in Damascus. We build brand-led websites for companies across the Levant and the Gulf — and the AI tools that keep working for them after launch.</p>
+          <dl class="facts">
+            <div><dt class="mono">Based in</dt><dd>Damascus, Syria</dd></div>
+            <div><dt class="mono">We serve</dt><dd>Levant · Gulf</dd></div>
+            <div><dt class="mono">We work in</dt><dd>Arabic · <span lang="ar" class="ar-inline">العربية</span> · English</dd></div>
+          </dl>
+        </div>
+        <div class="mosaic reveal">
+          <figure class="mosaic__a"><img src="assets/screen.webp" alt="A Revica website on screen reading 'Ideas into Digital Experiences'" loading="lazy" /></figure>
+          <figure class="mosaic__b"><img src="assets/poster.webp" alt="Revica poster: Brand, Strategy, Identity, Impact" loading="lazy" /></figure>
+          <figure class="mosaic__c"><img src="assets/mountains.webp" alt="Pink and blue painted mountains" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 SIX VERBS ============ -->
+    <section class="section section--ink verbs" id="services" data-chapter="02" data-name="What we do">
+      <div class="container">
+        <div class="verbs__head reveal">
+          <p class="eyebrow mono lime">02 — What we do</p>
+          <h2 class="h2 serif">Six verbs. <em>One studio.</em></h2>
+          <p class="verbs__sentence serif" aria-live="polite">We <span id="verbWord" class="verbs__word">brand</span> <span class="muted-ink">your</span> <span id="verbObj">idea</span>.</p>
+        </div>
+
+        <ol class="verbs__grid">
+          <li class="verb reveal" data-accent="blue"  data-verb="brand"    data-obj="voice">
+            <span class="verb__n mono">01</span>
+            <span class="pill"><span class="pill__en">Brand ↗</span><span class="pill__ar" lang="ar">علامة</span></span>
+            <p>Identity, naming and visual systems — and the voice that ties them together.</p>
+          </li>
+          <li class="verb reveal" data-accent="pink"  data-verb="design"   data-obj="product">
+            <span class="verb__n mono">02</span>
+            <span class="pill"><span class="pill__en">Design ↗</span><span class="pill__ar" lang="ar">تصميم</span></span>
+            <p>UI and UX for sites and products, built around how your customers decide.</p>
+          </li>
+          <li class="verb reveal" data-accent="lime"  data-verb="build"    data-obj="website">
+            <span class="verb__n mono">03</span>
+            <span class="pill"><span class="pill__en">Build ↗</span><span class="pill__ar" lang="ar">بناء</span></span>
+            <p>Fast, responsive sites and web apps in React, TypeScript and Tailwind.</p>
+          </li>
+          <li class="verb reveal" data-accent="blue"  data-verb="launch"   data-obj="business online">
+            <span class="verb__n mono">04</span>
+            <span class="pill"><span class="pill__en">Launch ↗</span><span class="pill__ar" lang="ar">إطلاق</span></span>
+            <p>Hosting, domains, SEO and analytics — set up right on day one.</p>
+          </li>
+          <li class="verb reveal" data-accent="pink"  data-verb="scale"    data-obj="team with AI agents">
+            <span class="verb__n mono">05</span>
+            <span class="pill"><span class="pill__en">Scale ↗</span><span class="pill__ar" lang="ar">توسّع</span></span>
+            <p>AI agents that answer, qualify and report — wired into your own data.</p>
+          </li>
+          <li class="verb reveal" data-accent="lime"  data-verb="remember" data-obj="site, every month">
+            <span class="verb__n mono">06</span>
+            <span class="pill"><span class="pill__en">Remember ↗</span><span class="pill__ar" lang="ar">تذكّر</span></span>
+            <p>Ongoing care on a monthly plan: updates, content and steady improvements.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 03 AI ============ -->
+    <section class="section section--blue ai" id="ai" data-chapter="03" data-name="AI, built in">
+      <div class="container ai__grid">
+        <div class="ai__copy reveal">
+          <p class="eyebrow mono lime">03 — AI, built in</p>
+          <h2 class="h2 serif">Sites that work. <em>Agents that work for you.</em></h2>
+          <p class="body-lg">Our agents sit on top of your own data. Ask “what sold best this week?” in plain Arabic or English — get the answer, a daily report and a next step.</p>
+          <ul class="tags mono">
+            <li>Daily reports</li><li>Lead qualification</li><li>WhatsApp ordering</li>
+          </ul>
+        </div>
+
+        <div class="agent reveal" id="agent">
+          <img class="agent__portrait" src="assets/portrait.webp" alt="" loading="lazy" />
+          <div class="agent__window" id="agentWindow" dir="ltr">
+            <div class="agent__bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="mono agent__title">revica-agent · <span class="agent__live">live demo</span></span>
+              <div class="lang" role="group" aria-label="Agent language">
+                <button type="button" class="lang__btn is-on" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang__btn" data-lang="ar" aria-pressed="false">عربي</button>
+              </div>
+            </div>
+            <div class="agent__log" id="agentLog" aria-live="polite"></div>
+            <div class="agent__prompts" id="agentPrompts"></div>
+            <p class="agent__note mono" id="agentNote">Sample data — your agent runs on your own.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 SELECTED WORK ============ -->
+    <section class="section section--pink work" id="work" data-chapter="04" data-name="Selected work">
+      <div class="container work__grid">
+        <div class="work__head reveal">
+          <p class="eyebrow mono">04 — Selected work</p>
+          <h2 class="work__title serif">Selected <em>work.</em></h2>
+          <img class="work__jumper" src="assets/jumper.webp" alt="Illustrated figure leaping through a blue sky" loading="lazy" />
+        </div>
+
+        <ol class="projects">
+          <li class="project" data-accent="blue" data-url="tracecool.com">
+            <button class="project__row" aria-expanded="false">
+              <span class="mono">01</span>
+              <span class="project__name serif">Tracecool</span>
+              <span class="mono project__tag">HVAC · Lebanon</span>
+              <span class="project__plus" aria-hidden="true"></span>
+            </button>
+            <div class="project__body">
+              <div>
+                <p>Corporate website for Lebanon’s leading VRP supplier and HVAC engineering firm — VRF systems, chillers and precision cooling for projects across MENA, Africa and Europe.</p>
+                <p class="mono label">What we delivered</p>
+                <ul><li>Brand-led corporate website</li><li>English site, Arabic-ready</li><li>SEO and social-share setup</li></ul>
+                <a class="mono ulink" href="https://tracecool.com" target="_blank" rel="noopener">tracecool.com ↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="project" data-accent="pink" data-url="taibadates.com">
+            <button class="project__row" aria-expanded="false">
+              <span class="mono">02</span>
+              <span class="project__name serif">Taiba Dates</span>
+              <span class="mono project__tag">Food brand</span>
+              <span class="project__plus" aria-hidden="true"></span>
+            </button>
+            <div class="project__body">
+              <div>
+                <!-- TODO: add one line on who Taiba are and where they sell (from the portfolio) -->
+                <p>Brand website for Taiba Dates — built to present the product with the same care it is grown with.</p>
+                <p class="mono label">What we delivered</p>
+                <ul><li>Brand website</li><li>Product showcase</li></ul>
+                <a class="mono ulink" href="https://taibadates.com" target="_blank" rel="noopener">taibadates.com ↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="project" data-accent="lime" data-url="crazyads">
+            <button class="project__row" aria-expanded="false">
+              <span class="mono">03</span>
+              <span class="project__name serif">CrazyAds</span>
+              <span class="mono project__tag">Media agency · MENA</span>
+              <span class="project__plus" aria-hidden="true"></span>
+            </button>
+            <div class="project__body">
+              <div>
+                <p>Website for a creative and media agency. An agency that sells ideas needs a site that is the pitch — bold, fast and built around their work.</p>
+                <p class="mono label">What we delivered</p>
+                <ul><li>Agency website</li><li>Portfolio showcase</li><li>Ongoing co-branded partnership</li></ul>
+                <!-- TODO: add CrazyAds web address link -->
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- floating browser preview that follows the cursor over project rows -->
+      <div class="peek" id="peek" aria-hidden="true">
+        <div class="peek__bar"><span class="dots"><i></i><i></i><i></i></span><span class="mono" id="peekUrl">tracecool.com</span></div>
+        <div class="peek__screen" id="peekScreen">
+          <span class="peek__name serif" id="peekName">Tracecool</span>
+          <span class="peek__blocks"><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 PROMISES ============ -->
+    <section class="section section--ink promises" id="promises" data-chapter="05" data-name="What every client gets">
+      <div class="container">
+        <p class="eyebrow mono lime reveal">05 — What every client gets</p>
+        <h2 class="h2 serif reveal">Four promises, <em>on every project.</em></h2>
+        <ol class="promises__grid">
+          <li class="promise reveal" style="--c: var(--lime)">
+            <span class="promise__n serif">01</span>
+            <h3>Bilingual by default</h3>
+            <p>Arabic and English, with right-to-left done properly.</p>
+            <p class="promise__demo" aria-hidden="true"><span>Hello</span><span lang="ar" dir="rtl">مرحباً</span></p>
+          </li>
+          <li class="promise reveal" style="--c: var(--pink)">
+            <span class="promise__n serif">02</span>
+            <h3>Fast on every phone</h3>
+            <p>Built for the real networks and devices of the region.</p>
+            <p class="promise__demo mono" aria-hidden="true"><span class="meter"><i></i></span> 3G ready</p>
+          </li>
+          <li class="promise reveal" style="--c: var(--peri)">
+            <span class="promise__n serif">03</span>
+            <h3>Built to grow</h3>
+            <p>Clean code your next feature — or AI agent — can stand on.</p>
+            <p class="promise__demo mono" aria-hidden="true">v1 → v2 → <span class="cursor">agent</span></p>
+          </li>
+          <li class="promise reveal" style="--c: var(--lime)">
+            <span class="promise__n serif">04</span>
+            <h3>One team, start to finish</h3>
+            <p>The people who design it are the people who maintain it.</p>
+            <p class="promise__demo mono" aria-hidden="true">design = maintain</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" data-chapter="06" data-name="Let’s talk">
+      <div class="contact__bg" aria-hidden="true"><img src="assets/collage-top.webp" alt="" loading="lazy" /></div>
+      <div class="container contact__inner">
+        <h2 class="contact__title serif reveal">Let’s build something <em>worth remembering.</em></h2>
+        <div class="contact__rows reveal">
+          <a href="mailto:revicatech@gmail.com"><span class="mono lime">Email</span><span>revicatech@gmail.com</span></a>
+          <a href="https://wa.me/963994617821" target="_blank" rel="noopener"><span class="mono lime">WhatsApp</span><span dir="ltr">+963 994 617 821</span></a>
+          <!-- TODO: add the website address -->
+          <a href="#top"><span class="mono lime">Web</span><span>revica.___</span></a>
+        </div>
+        <footer class="footer mono">
+          <span>REVICA — Portfolio 2026</span>
+          <span id="memoryLine">Damascus · Levant · Gulf</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- returning-visitor note -->
+  <aside class="toast" id="toast" role="status" hidden>
+    <p class="mono lime">We remembered.</p>
+    <p id="toastText"></p>
+    <div class="toast__actions">
+      <a href="#" id="toastJump" class="btn btn--lime btn--sm">Pick up there ↗</a>
+      <button type="button" id="toastClose" class="link-btn">Dismiss</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
