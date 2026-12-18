@@ -107,7 +107,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2 className="h2 serif">
                 Ask it <em>anything.</em>
               </h2>
-              <p className="body-lg">This demo runs on sample data from a food brand. Yours runs on your own orders, leads and messages.</p>
+              <p className="body-lg">This demo runs on sample data from a local home-services business. Yours runs on your own calls, leads, reviews and messages.</p>
             </div>
             <AgentDemo />
           </div>

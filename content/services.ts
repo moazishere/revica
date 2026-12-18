@@ -258,17 +258,17 @@ export const services: Service[] = [
     short: 'AI agents on your own data that answer customers, qualify leads and send you a daily report in plain English.',
     seoTitle: 'AI Agents & Automation for Small Businesses',
     metaDescription:
-      'Custom AI agents for US small businesses: answer customer questions, qualify leads, take orders by SMS and send daily reports — connected to your own data.',
+      'Custom AI agents for US small businesses: answer customers by chat and text, qualify leads, follow up on Google reviews and send daily reports — connected to your own data.',
     h1: ['AI agents that keep working', 'after you close.'],
-    lede: 'Agents that sit on top of your own orders, leads and messages — answering customers, qualifying leads and telling you what to do next, in plain English.',
+    lede: 'Agents that sit on top of your own calls, leads, reviews and messages — answering customers, qualifying leads and telling you what to do next, in plain English.',
     intro: [
       'Small teams lose customers in the gaps: the message that came in at 9 PM, the lead nobody followed up, the report nobody had time to pull. AI agents are good at exactly that kind of repetitive, always-on work.',
-      'We build agents around your own data and your own rules. Ask “what sold best this week?” and get the answer, a chart and a next step. Let the agent answer common questions, qualify new leads and hand the conversation to a person when it matters.',
+      'We build agents around your own data and your own rules. Ask “where are my leads coming from?” and get the answer, a chart and a next step. Let the agent answer common questions, qualify new leads and hand the conversation to a person when it matters.',
     ],
     included: [
       { title: 'Customer-facing chat and SMS', text: 'Answers common questions on your website or by text, 24/7, in your tone.' },
       { title: 'Lead qualification', text: 'Asks the right questions, scores the lead and routes hot ones to you immediately.' },
-      { title: 'Daily and weekly reports', text: 'Sales, leads and response times summarized in plain English, sent where you read them.' },
+      { title: 'Daily and weekly reports', text: 'Calls, leads, sales, reviews and response times summarized in plain English, sent where you read them.' },
       { title: 'Orders and bookings', text: 'Takes orders or booking requests by chat or SMS and logs them in your system.' },
       { title: 'Connected to your data', text: 'Orders, CRM, spreadsheets and inboxes — the agent works from your real numbers.' },
       { title: 'Guardrails and handoff', text: 'Clear limits on what the agent can say and do, and a human handoff for anything sensitive.' },

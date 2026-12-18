@@ -172,12 +172,12 @@ export default function HomePage() {
               Sites that work. <em>Agents that work for you.</em>
             </h2>
             <p className="body-lg">
-              Our agents sit on top of your own data. Ask “what sold best this week?” in plain English — get the answer, a daily report and a next step. They answer customers after hours and qualify leads before you pick up the phone.
+              Our agents sit on top of your own data. Ask “where are my leads coming from?” in plain English — get the answer, a daily report and a next step. They answer customers after hours and qualify leads before you pick up the phone.
             </p>
             <ul className="tags mono">
               <li>Daily reports</li>
               <li>Lead qualification</li>
-              <li>SMS ordering</li>
+              <li>Review requests</li>
               <li>After-hours replies</li>
             </ul>
             <p className="ai__more">
