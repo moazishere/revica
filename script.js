@@ -206,27 +206,33 @@
 
   /* ---------- 03: AI agent demo ---------- */
   const AGENT = {
-    hello: ["Hi there — I'm your store's agent. I read your orders, leads and chats. Ask me anything."],
+    hello: ["Hi there — I'm your business agent. I read your calls, texts, leads and Google reviews. Ask me anything."],
     next: 'Next step',
     note: 'Sample data — your agent runs on your own.',
     prompts: [
       {
-        q: 'What sold best this week?',
-        a: ['', { b: 'Medjool 2 lb boxes' }, ' led the week — 412 orders, up 18% on last week. Sukkari gift packs came second.'],
-        bars: [['Medjool 2 lb', 412], ['Sukkari gift', 268], ['Ajwa 1 lb', 191], ['Mixed tray', 140]],
-        step: 'Restock Medjool 2 lb before Thursday — at this pace it runs out in 4 days.',
+        q: 'Where are my leads coming from?',
+        a: ['', { b: 'Google Maps' }, ' led the week — 64 leads, up 18% on last week. Google Ads came second.'],
+        bars: [['Google Maps', 64], ['Google Ads', 41], ['Facebook', 22], ['Referrals', 18]],
+        step: 'Move $200 of ad budget to "gutter repair near me" — it has the lowest cost per lead.',
       },
       {
         q: "Send me today's report",
-        a: ["Here's today, as of 6:00 PM. ", { b: 'Two text orders' }, ' are still waiting for confirmation.'],
-        stats: [['38', 'orders'], ['9', 'new leads'], ['2m', 'avg reply']],
+        a: ["Here's today, as of 6:00 PM. ", { b: 'Two text quote requests' }, ' are still waiting for a reply.'],
+        stats: [['14', 'calls'], ['9', 'new leads'], ['2m', 'avg reply']],
         step: "I'll text you this report every evening at 6:00 PM.",
       },
       {
+        q: 'How are my Google reviews?',
+        a: ['Your rating is holding steady at ', { b: '4.7 stars' }, ' — 12 new reviews this month, and 3 are still waiting for a reply.'],
+        stats: [['4.7', 'avg rating'], ['12', 'new reviews'], ['3', 'to reply']],
+        step: "I've texted 8 recent customers a review link and drafted replies to the 3 open reviews.",
+      },
+      {
         q: 'Qualify the newest lead',
-        a: ['A ', { b: 'boutique hotel group in Austin' }, ' — 3 properties, asking for bulk gift boxes before the holidays. High intent.'],
+        a: ['A ', { b: 'homeowner in Raleigh, NC' }, ' — full gutter replacement on a two-story house, wants a quote this week. High intent.'],
         score: 86,
-        step: "I've drafted a reply with wholesale pricing and booked a follow-up for 10:00 AM.",
+        step: "I've drafted a quote reply and booked a follow-up call for 10:00 AM.",
       },
     ],
   };
