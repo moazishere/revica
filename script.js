@@ -133,7 +133,7 @@
 
   /* ---------- marquee: duplicate content for a seamless loop ---------- */
   const track = $('#marquee');
-  if (track) track.innerHTML += track.innerHTML;
+  if (track) track.innerHTML = track.innerHTML.repeat(4);
 
   /* ---------- nav: solid on scroll + current chapter ---------- */
   const nav = $('#nav');
@@ -205,65 +205,35 @@
   }
 
   /* ---------- 03: AI agent demo ---------- */
-  const AR_DIGITS = (s) => s.replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
   const AGENT = {
-    en: {
-      hello: [`Marhaba — I'm your store's agent. I read your orders, leads and WhatsApp chats. Ask me anything.`],
-      next: 'Next step',
-      note: 'Sample data — your agent runs on your own.',
-      prompts: [
-        {
-          q: 'What sold best this week?',
-          a: ['', { b: 'Medjool 1kg boxes' }, ' led the week — 412 orders, up 18% on last week. Sukkari gift packs came second.'],
-          bars: [['Medjool 1kg', 412], ['Sukkari gift', 268], ['Ajwa 500g', 191], ['Mixed tray', 140]],
-          step: 'Restock Medjool 1kg before Thursday — at this pace it runs out in 4 days.',
-        },
-        {
-          q: "Send me today's report",
-          a: ["Here's today, as of 18:00. ", { b: 'Two WhatsApp orders' }, ' are still waiting for confirmation.'],
-          stats: [['38', 'orders'], ['9', 'new leads'], ['2m', 'avg reply']],
-          step: "I'll send this to your WhatsApp every evening at 18:00.",
-        },
-        {
-          q: 'Qualify the newest lead',
-          a: ['A ', { b: 'hotel group in Riyadh' }, ' — 3 properties, asking for bulk gift boxes before Ramadan. High intent.'],
-          score: 86,
-          step: "I've drafted a reply with wholesale pricing and booked a follow-up for 10:00.",
-        },
-      ],
-    },
-    ar: {
-      hello: ['مرحباً — أنا وكيل متجرك. أقرأ طلباتك وعملاءك ومحادثات واتساب. اسألني أي شيء.'],
-      next: 'الخطوة التالية',
-      note: 'بيانات تجريبية — وكيلك يعمل على بياناتك أنت.',
-      prompts: [
-        {
-          q: 'ما الأكثر مبيعاً هذا الأسبوع؟',
-          a: [{ b: 'علب المجهول ١ كغ' }, ' تصدّرت الأسبوع — ٤١٢ طلباً، بزيادة ١٨٪ عن الأسبوع الماضي. علب السكري للهدايا في المرتبة الثانية.'],
-          bars: [['مجهول ١ كغ', 412], ['سكري هدايا', 268], ['عجوة ٥٠٠غ', 191], ['تشكيلة', 140]],
-          step: 'أعد تعبئة مخزون المجهول ١ كغ قبل الخميس — بهذا المعدل سينفد خلال ٤ أيام.',
-        },
-        {
-          q: 'أرسل لي تقرير اليوم',
-          a: ['هذا تقرير اليوم حتى الساعة ١٨:٠٠. ', { b: 'طلبان عبر واتساب' }, ' بانتظار التأكيد.'],
-          stats: [['٣٨', 'طلباً'], ['٩', 'عملاء جدد'], ['٢د', 'متوسط الرد']],
-          step: 'سأرسل لك هذا التقرير على واتساب كل مساء الساعة ١٨:٠٠.',
-        },
-        {
-          q: 'قيّم آخر عميل محتمل',
-          a: [{ b: 'مجموعة فنادق في الرياض' }, ' — ٣ فروع، تطلب علب هدايا بالجملة قبل رمضان. نية شراء عالية.'],
-          score: 86,
-          step: 'جهّزت مسودة رد بأسعار الجملة وحجزت موعد متابعة الساعة ١٠:٠٠.',
-        },
-      ],
-    },
+    hello: ["Hi there — I'm your store's agent. I read your orders, leads and chats. Ask me anything."],
+    next: 'Next step',
+    note: 'Sample data — your agent runs on your own.',
+    prompts: [
+      {
+        q: 'What sold best this week?',
+        a: ['', { b: 'Medjool 2 lb boxes' }, ' led the week — 412 orders, up 18% on last week. Sukkari gift packs came second.'],
+        bars: [['Medjool 2 lb', 412], ['Sukkari gift', 268], ['Ajwa 1 lb', 191], ['Mixed tray', 140]],
+        step: 'Restock Medjool 2 lb before Thursday — at this pace it runs out in 4 days.',
+      },
+      {
+        q: "Send me today's report",
+        a: ["Here's today, as of 6:00 PM. ", { b: 'Two text orders' }, ' are still waiting for confirmation.'],
+        stats: [['38', 'orders'], ['9', 'new leads'], ['2m', 'avg reply']],
+        step: "I'll text you this report every evening at 6:00 PM.",
+      },
+      {
+        q: 'Qualify the newest lead',
+        a: ['A ', { b: 'boutique hotel group in Austin' }, ' — 3 properties, asking for bulk gift boxes before the holidays. High intent.'],
+        score: 86,
+        step: "I've drafted a reply with wholesale pricing and booked a follow-up for 10:00 AM.",
+      },
+    ],
   };
 
-  const agentWin = $('#agentWindow');
   const agentLog = $('#agentLog');
   const agentPrompts = $('#agentPrompts');
   const agentNote = $('#agentNote');
-  let lang = 'en';
   let runId = 0;
 
   const scrollLog = () => { agentLog.scrollTop = agentLog.scrollHeight; };
@@ -314,7 +284,7 @@
     wrap.innerHTML = rows.map(([label, v]) => `
       <div class="bar"><span>${label}</span>
         <span class="bar__track"><span class="bar__fill" data-w="${(v / max) * 100}"></span></span>
-        <span class="bar__v">${lang === 'ar' ? AR_DIGITS(String(v)) : v}</span></div>`).join('');
+        <span class="bar__v">${v}</span></div>`).join('');
     m.appendChild(wrap);
     requestAnimationFrame(() => requestAnimationFrame(() => {
       $$('.bar__fill', wrap).forEach((f) => { f.style.width = f.dataset.w + '%'; });
@@ -331,8 +301,8 @@
   function renderScore(m, score) {
     const wrap = document.createElement('div');
     wrap.className = 'score';
-    const label = lang === 'ar' ? 'تقييم العميل من ١٠٠' : 'Lead score out of 100';
-    wrap.innerHTML = `<div class="score__ring"><span>${lang === 'ar' ? AR_DIGITS(String(score)) : score}</span></div><span>${label}</span>`;
+    const label = 'Lead score out of 100';
+    wrap.innerHTML = `<div class="score__ring"><span>${score}</span></div><span>${label}</span>`;
     m.appendChild(wrap);
     requestAnimationFrame(() => requestAnimationFrame(() => $('.score__ring', wrap).style.setProperty('--p', score)));
   }
@@ -350,27 +320,19 @@
       await wait(500);
       const next = document.createElement('div');
       next.className = 'msg__next';
-      next.innerHTML = `<b>${AGENT[lang].next}</b>`;
+      next.innerHTML = `<b>${AGENT.next}</b>`;
       m.appendChild(next);
       await stream(next, [p.step], id);
     });
     if (id === runId) $$('.prompt', agentPrompts).forEach((b) => { b.disabled = false; });
   }
 
-  function setLang(next) {
-    lang = next;
+  function initAgent() {
     runId++;
-    agentWin.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    agentWin.lang = lang;
-    $$('.lang__btn').forEach((b) => {
-      const on = b.dataset.lang === lang;
-      b.classList.toggle('is-on', on);
-      b.setAttribute('aria-pressed', on);
-    });
     agentLog.innerHTML = '';
-    agentNote.textContent = AGENT[lang].note;
+    agentNote.textContent = AGENT.note;
     agentPrompts.innerHTML = '';
-    AGENT[lang].prompts.forEach((p) => {
+    AGENT.prompts.forEach((p) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'prompt';
@@ -378,11 +340,8 @@
       b.addEventListener('click', () => ask(p));
       agentPrompts.appendChild(b);
     });
-    const id = runId;
-    botSay(AGENT[lang].hello, id);
+    botSay(AGENT.hello, runId);
   }
-
-  $$('.lang__btn').forEach((b) => b.addEventListener('click', () => b.dataset.lang !== lang && setLang(b.dataset.lang)));
 
   // start the demo the first time it scrolls into view
   const agentEl = $('#agent');
@@ -391,7 +350,7 @@
     if (!entries[0].isIntersecting || agentStarted) return;
     agentStarted = true;
     obs.disconnect();
-    setLang('en');
+    initAgent();
     setTimeout(() => {
       const first = $('.prompt', agentPrompts);
       if (first && !agentLog.querySelector('.msg--user')) first.click();
