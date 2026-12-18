@@ -620,7 +620,7 @@ p .ulink, .body-lg .ulink { font-size: inherit; }
 .cases { display: grid; gap: 28px; }
 .case-card a { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(16px, 2vw, 24px); border-radius: 24px; background: rgba(255, 255, 255, .35); transition: background-color .4s, transform .5s var(--ease); }
 .case-card a:hover { background: rgba(255, 255, 255, .6); transform: translateY(-4px); }
-.case-card__frame { aspect-ratio: 16 / 11; border-radius: 16px; }
+.case-card__frame { width: 100%; height: auto; aspect-ratio: 16 / 11; border-radius: 16px; }
 .case-card__frame .frame__screen { --accent: inherit; }
 .case-card__frame .frame__screen::before { background: var(--accent); }
 .case-card a:hover .frame__screen::before { transform: translate(-30px, 30px) scale(1.15); }
