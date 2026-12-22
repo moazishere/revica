@@ -3,7 +3,7 @@ import Image from 'next/image'
 import type { CSSProperties } from 'react'
 import { site } from '@/lib/site'
 import { pageMeta } from '@/lib/meta'
-import { HeroArt } from '@/components/HeroArt'
+import { HeroStage } from '@/components/HeroStage'
 import { ServicesVerbs } from '@/components/ServicesVerbs'
 import { AgentDemo } from '@/components/AgentDemo'
 import { ProjectsList } from '@/components/ProjectsList'
@@ -40,30 +40,8 @@ export default function HomePage() {
           <p className="hero__lede">
             We build the website and marketing that bring customers in, and the AI systems that help your team handle them.
           </p>
-          <ul className="paths">
-            <li>
-              <Link href="/growth-plan" className="path" data-accent="lime">
-                <span className="path__name serif">Get found</span>
-                <span className="path__text">No website, SEO or growth plan yet? We build all three.</span>
-                <span className="path__tags mono">Website · SEO · Google Ads</span>
-                <span className="path__cta">
-                  Get your growth plan <Arrow />
-                </span>
-              </Link>
-            </li>
-            <li>
-              <Link href="/services/ai-systems" className="path" data-accent="pink">
-                <span className="path__name serif">Run smarter</span>
-                <span className="path__text">Already growing? We add AI to the way your team works.</span>
-                <span className="path__tags mono">AI assistants · RAG · AI apps</span>
-                <span className="path__cta">
-                  Explore AI systems <Arrow />
-                </span>
-              </Link>
-            </li>
-          </ul>
         </div>
-        <HeroArt />
+        <HeroStage />
       </section>
 
       {/* ============ 01 AI ============ */}

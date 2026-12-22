@@ -18,7 +18,7 @@ export default function PrivacyPage() {
           <h1 className="page-hero__title serif">
             Short, plain <em>and honest.</em>
           </h1>
-          <p className="page-hero__lede">Last updated: December 18, 2026</p>
+          <p className="page-hero__lede">Last updated: December 22, 2026</p>
         </div>
       </section>
       <section className="section section--cream" data-chapter="01" data-name="Policy">
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           </p>
           <h2>What stays in your browser</h2>
           <p>
-            The site remembers a few things to make your visit nicer: where you dragged the verb stickers, how many times you have visited, and the last section you read. These are stored in your own browser’s local storage, are never sent to us, and you can clear them at any time by clearing your site data.
+            The site remembers a few things to make your visit nicer: how many times you have visited and the last section you read. These are stored in your own browser’s local storage, are never sent to us, and you can clear them at any time by clearing your site data.
           </p>
           <h2>Cookies and analytics</h2>
           <p>

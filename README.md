@@ -25,6 +25,8 @@ npm start
 | Structured data (JSON-LD) | `lib/schema.ts` |
 | `robots.txt`, `sitemap.xml`, `llms.txt`, manifest | `app/robots.ts`, `app/sitemap.ts`, `app/llms.txt/route.ts`, `app/manifest.ts` |
 
+The hero video is our own 3D scene: `video/hero.py` (Blender) renders the frames, `video/composite.py` adds the halftone, and ffmpeg encodes them to `public/video/`.
+
 Add a case study or service by adding an entry to the content file: the page, sitemap, llms.txt, JSON-LD and share image are generated from it.
 
 The old single-file site is kept in `legacy-html/`.
