@@ -1,6 +1,6 @@
 import { renderOg, ogSize, ogContentType } from '@/lib/og'
 
-export const alt = 'Revica services: websites, apps and systems, SEO and AI search, Google Ads, social media and AI agents.'
+export const alt = 'Revica services: websites, apps and systems, SEO and AI search, Google Ads, social media and AI systems.'
 export const size = ogSize
 export const contentType = ogContentType
 

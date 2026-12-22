@@ -15,7 +15,7 @@ export const metadata = pageMeta({
   title: site.defaultTitle,
   absoluteTitle: true,
   description:
-    'Revica is a remote-first web design and growth marketing studio for US small and medium-sized businesses. Websites, apps, SEO, AI search, Google Ads, social media and AI agents — one team, one plan.',
+    'Revica builds websites, SEO and growth marketing for US businesses that need to get found, and AI systems, RAG and custom AI apps for teams that are already growing.',
   path: '/',
 })
 
@@ -32,101 +32,72 @@ export default function HomePage() {
       {/* ============ 00 HERO ============ */}
       <section className="hero" data-chapter="00" data-name="Revica" id="top">
         <div className="hero__copy">
-          <p className="eyebrow mono lime">Web design · SEO · Growth — for US small businesses</p>
+          <p className="eyebrow mono lime">Websites &amp; growth · AI systems — for US businesses</p>
           <h1 className="hero__title serif" aria-label="Built to be remembered.">
             <span className="line">Built to be </span>
             <Remembered />
           </h1>
           <p className="hero__lede">
-            We design, build and grow websites for small and medium-sized businesses across the United States — with SEO, Google Ads and AI agents run by the same team.
+            We build the website and marketing that bring customers in, and the AI systems that help your team handle them.
           </p>
-          <div className="hero__ctas">
-            <Link href="/growth-plan" className="btn btn--cream">
-              Get your growth plan <Arrow />
-            </Link>
-            <Link href="/work" className="btn btn--ghost">
-              See the results
-            </Link>
-          </div>
+          <ul className="paths">
+            <li>
+              <Link href="/growth-plan" className="path" data-accent="lime">
+                <span className="path__name serif">Get found</span>
+                <span className="path__text">No website, SEO or growth plan yet? We build all three.</span>
+                <span className="path__tags mono">Website · SEO · Google Ads</span>
+                <span className="path__cta">
+                  Get your growth plan <Arrow />
+                </span>
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/ai-systems" className="path" data-accent="pink">
+                <span className="path__name serif">Run smarter</span>
+                <span className="path__text">Already growing? We add AI to the way your team works.</span>
+                <span className="path__tags mono">AI assistants · RAG · AI apps</span>
+                <span className="path__cta">
+                  Explore AI systems <Arrow />
+                </span>
+              </Link>
+            </li>
+          </ul>
         </div>
         <HeroArt />
       </section>
 
-      <Marquee />
-
-      {/* ============ 01 WHO WE ARE ============ */}
-      <section className="section section--cream about" id="about" data-chapter="01" data-name="Who we are">
-        <div className="container about__grid">
-          <div className="about__copy reveal">
-            <p className="eyebrow mono blue">01 — Who we are</p>
+      {/* ============ 01 AI ============ */}
+      <section className="section section--blue ai" id="ai" data-chapter="01" data-name="AI systems">
+        <div className="container ai__grid">
+          <div className="ai__copy reveal">
+            <p className="eyebrow mono lime">01 — AI systems</p>
             <h2 className="h2 serif">
-              We turn ideas into <em>digital experiences.</em>
+              Your team, <em>with fewer loose ends.</em>
             </h2>
             <p className="body-lg">
-              Revica is a fully online design, engineering and marketing studio. We help small and medium-sized businesses in the US look as good as they are — then get found, get chosen and get remembered.
+              Our AI assistants work from your own data. Ask “where are my leads coming from?” in plain English — get the answer, a daily report and a next step. They organize incoming requests, flag what is urgent and find answers in your own documents, while your team makes the decisions.
             </p>
-            <dl className="facts">
-              <div>
-                <dt className="mono">Studio</dt>
-                <dd>Online · Remote-first</dd>
-              </div>
-              <div>
-                <dt className="mono">We serve</dt>
-                <dd>United States · Levant · Gulf</dd>
-              </div>
-              <div>
-                <dt className="mono">Built for</dt>
-                <dd>Small &amp; medium businesses</dd>
-              </div>
-            </dl>
+            <ul className="tags mono">
+              <li>Daily reports</li>
+              <li>Lead qualification</li>
+              <li>Request triage</li>
+              <li>Answers from your documents</li>
+            </ul>
+            <p className="ai__more">
+              <Link href="/services/ai-systems" className="btn btn--cream">
+                Explore AI systems <Arrow />
+              </Link>
+            </p>
           </div>
-          <div className="mosaic reveal">
-            <figure className="mosaic__a">
-              <BrowserFrame url="revicatech.com" className="frame--hero">
-                <p className="frame__eyebrow mono">Revica — studio</p>
-                <p className="frame__title serif">
-                  Ideas into <em>digital experiences.</em>
-                </p>
-                <span className="frame__blocks" aria-hidden="true">
-                  <i />
-                  <i />
-                  <i />
-                </span>
-              </BrowserFrame>
-            </figure>
-            <figure className="mosaic__b">
-              <Image src="/assets/poster.webp" alt="Revica poster: Brand, Strategy, Identity, Impact" width={462} height={527} sizes="(max-width: 860px) 45vw, 300px" />
-            </figure>
-            <figure className="mosaic__c">
-              <Image src="/assets/mountains.webp" alt="Pink and blue painted mountains" width={615} height={564} sizes="(max-width: 860px) 45vw, 300px" />
-            </figure>
-          </div>
+          <AgentDemo />
         </div>
       </section>
 
-      {/* ============ 02 WHAT WE DO ============ */}
-      <section className="section section--ink verbs" id="services" data-chapter="02" data-name="What we do">
-        <div className="container">
-          <div className="verbs__head reveal">
-            <p className="eyebrow mono lime">02 — What we do</p>
-            <h2 className="h2 serif">
-              Six verbs. <em>One studio.</em>
-            </h2>
-          </div>
-          <ServicesVerbs />
-          <p className="verbs__all reveal">
-            <Link href="/services" className="btn btn--ghost">
-              All services <Arrow />
-            </Link>
-          </p>
-        </div>
-      </section>
-
-      {/* ============ 03 GROWTH PLAN ============ */}
-      <section className="section section--cream growth" id="growth" data-chapter="03" data-name="Growth plan">
+      {/* ============ 02 GROWTH PLAN ============ */}
+      <section className="section section--cream growth" id="growth" data-chapter="02" data-name="Growth plan">
         <div className="container">
           <div className="growth__head reveal">
-            <p className="eyebrow mono blue">03 — Growth plan</p>
+            <p className="eyebrow mono blue">02 — Growth plan</p>
             <h2 className="h2 serif">
               We help your business <em>grow.</em>
             </h2>
@@ -163,38 +134,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 04 AI ============ */}
-      <section className="section section--blue ai" id="ai" data-chapter="04" data-name="AI, built in">
-        <div className="container ai__grid">
-          <div className="ai__copy reveal">
-            <p className="eyebrow mono lime">04 — AI, built in</p>
-            <h2 className="h2 serif">
-              Sites that work. <em>Agents that work for you.</em>
-            </h2>
-            <p className="body-lg">
-              Our agents sit on top of your own data. Ask “where are my leads coming from?” in plain English — get the answer, a daily report and a next step. They answer customers after hours and qualify leads before you pick up the phone.
-            </p>
-            <ul className="tags mono">
-              <li>Daily reports</li>
-              <li>Lead qualification</li>
-              <li>Review requests</li>
-              <li>After-hours replies</li>
-            </ul>
-            <p className="ai__more">
-              <Link href="/services/ai-agents" className="btn btn--cream">
-                How our AI agents work <Arrow />
-              </Link>
-            </p>
-          </div>
-          <AgentDemo />
-        </div>
-      </section>
+      <Marquee />
 
-      {/* ============ 05 SELECTED WORK ============ */}
-      <section className="section section--pink work" id="work" data-chapter="05" data-name="Selected work">
+      {/* ============ 03 SELECTED WORK ============ */}
+      <section className="section section--pink work" id="work" data-chapter="03" data-name="Selected work">
         <div className="container work__grid">
           <div className="work__head reveal">
-            <p className="eyebrow mono">05 — Selected work</p>
+            <p className="eyebrow mono">03 — Selected work</p>
             <h2 className="work__title serif">
               Selected <em>work.</em>
             </h2>
@@ -208,6 +154,74 @@ export default function HomePage() {
                 All case studies ↗
               </Link>
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ 04 WHAT WE DO ============ */}
+      <section className="section section--ink verbs" id="services" data-chapter="04" data-name="What we do">
+        <div className="container">
+          <div className="verbs__head reveal">
+            <p className="eyebrow mono lime">04 — What we do</p>
+            <h2 className="h2 serif">
+              Six verbs. <em>One studio.</em>
+            </h2>
+          </div>
+          <ServicesVerbs />
+          <p className="verbs__all reveal">
+            <Link href="/services" className="btn btn--ghost">
+              All services <Arrow />
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* ============ 05 WHO WE ARE ============ */}
+      <section className="section section--cream about" id="about" data-chapter="05" data-name="Who we are">
+        <div className="container about__grid">
+          <div className="about__copy reveal">
+            <p className="eyebrow mono blue">05 — Who we are</p>
+            <h2 className="h2 serif">
+              We turn ideas into <em>digital experiences.</em>
+            </h2>
+            <p className="body-lg">
+              Revica is a fully online design, engineering and marketing studio. We help US businesses get found, get chosen and get remembered, then build the AI systems that help their teams keep up.
+            </p>
+            <dl className="facts">
+              <div>
+                <dt className="mono">Studio</dt>
+                <dd>Online · Remote-first</dd>
+              </div>
+              <div>
+                <dt className="mono">We serve</dt>
+                <dd>United States · Levant · Gulf</dd>
+              </div>
+              <div>
+                <dt className="mono">Built for</dt>
+                <dd>Businesses starting out or already growing</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="mosaic reveal">
+            <figure className="mosaic__a">
+              <BrowserFrame url="revicatech.com" className="frame--hero">
+                <p className="frame__eyebrow mono">Revica — studio</p>
+                <p className="frame__title serif">
+                  Ideas into <em>digital experiences.</em>
+                </p>
+                <span className="frame__blocks" aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                </span>
+              </BrowserFrame>
+            </figure>
+            <figure className="mosaic__b">
+              <Image src="/assets/poster.webp" alt="Revica poster: Brand, Strategy, Identity, Impact" width={462} height={527} sizes="(max-width: 860px) 45vw, 300px" />
+            </figure>
+            <figure className="mosaic__c">
+              <Image src="/assets/mountains.webp" alt="Pink and blue painted mountains" width={615} height={564} sizes="(max-width: 860px) 45vw, 300px" />
+            </figure>
           </div>
         </div>
       </section>

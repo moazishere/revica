@@ -4,6 +4,7 @@ import { pageMeta } from '@/lib/meta'
 import { serviceSchema } from '@/lib/schema'
 import { services, getService } from '@/content/services'
 import { getCaseStudy } from '@/content/work'
+import { workflowMailto } from '@/lib/site'
 import { JsonLd } from '@/components/JsonLd'
 import { AgentDemo } from '@/components/AgentDemo'
 import { Breadcrumbs, Faq, Arrow } from '@/components/ui'
@@ -27,6 +28,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!s) notFound()
   const idx = services.findIndex((x) => x.slug === s.slug)
   const next = services[(idx + 1) % services.length]
+  const isAi = s.slug === 'ai-systems'
   const cs = s.caseSlug ? getCaseStudy(s.caseSlug) : undefined
 
   return (
@@ -50,11 +52,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </h1>
           <p className="page-hero__lede">{s.lede}</p>
           <div className="hero__ctas">
-            <Link href="/contact" className="btn btn--lime">
-              Start a project <Arrow />
-            </Link>
-            <Link href="/growth-plan" className="btn btn--ghost">
-              See the growth plan
+            {isAi ? (
+              <a href={workflowMailto} className="btn btn--lime">
+                Ask for a 15-minute call <Arrow />
+              </a>
+            ) : (
+              <Link href="/contact" className="btn btn--lime">
+                Start a project <Arrow />
+              </Link>
+            )}
+            <Link href={isAi ? '/restoration' : '/growth-plan'} className="btn btn--ghost">
+              {isAi ? 'See a restoration example' : 'See the growth plan'}
             </Link>
           </div>
         </div>
@@ -99,7 +107,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      {s.slug === 'ai-agents' && (
+      {isAi && (
         <section className="section section--blue ai" id="demo" data-chapter="—" data-name="Live demo">
           <div className="container ai__grid">
             <div className="ai__copy reveal">
@@ -107,7 +115,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2 className="h2 serif">
                 Ask it <em>anything.</em>
               </h2>
-              <p className="body-lg">This demo runs on sample data from a local home-services business. Yours runs on your own calls, leads, reviews and messages.</p>
+              <p className="body-lg">This demo runs on sample data from a local home-services business. Yours runs on your own calls, leads, documents and messages.</p>
+              <p className="ai__more">
+                <Link href="/restoration" className="btn btn--cream">
+                  See it handle an emergency request <Arrow />
+                </Link>
+              </p>
             </div>
             <AgentDemo />
           </div>

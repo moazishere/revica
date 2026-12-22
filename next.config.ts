@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
     return [
       // old single-page anchors people may have bookmarked or shared
       { source: '/index.html', destination: '/', permanent: true },
+      { source: '/services/ai-agents', destination: '/services/ai-systems', permanent: true },
     ]
   },
 }

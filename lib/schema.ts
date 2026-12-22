@@ -81,7 +81,7 @@ export function serviceSchema(s: Service) {
     url: absoluteUrl(`/services/${s.slug}`),
     provider: { '@id': ORG_ID },
     areaServed: { '@type': 'Country', name: 'United States' },
-    audience: { '@type': 'BusinessAudience', name: 'Small and medium-sized businesses' },
+    audience: { '@type': 'BusinessAudience', name: 'Businesses in the United States' },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: `${s.name} — what’s included`,
@@ -115,5 +115,20 @@ export function caseStudySchema(c: CaseStudy) {
       description: c.industry,
     },
     keywords: c.services.join(', '),
+  }
+}
+
+/** Service schema for standalone industry pages. */
+export function landingServiceSchema({ name, description, path, audience }: { name: string; description: string; path: string; audience: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${absoluteUrl(path)}#service`,
+    name,
+    description,
+    url: absoluteUrl(path),
+    provider: { '@id': ORG_ID },
+    areaServed: { '@type': 'Country', name: 'United States' },
+    audience: { '@type': 'BusinessAudience', name: audience },
   }
 }

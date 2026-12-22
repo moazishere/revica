@@ -40,6 +40,9 @@ export function SiteFooter() {
                     <Link href={`/services/${s.slug}`}>{s.name}</Link>
                   </li>
                 ))}
+                <li>
+                  <Link href="/restoration">AI for restoration</Link>
+                </li>
               </ul>
             </div>
             <div>

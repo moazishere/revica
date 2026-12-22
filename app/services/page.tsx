@@ -4,9 +4,9 @@ import { services } from '@/content/services'
 import { Breadcrumbs, Arrow } from '@/components/ui'
 
 export const metadata = pageMeta({
-  title: 'Services — Websites, Apps, SEO, Google Ads, Social & AI Agents',
+  title: 'Services — Websites, SEO, Google Ads & AI Systems',
   description:
-    'Everything a US small business needs to get found and chosen online: website design, web apps and business systems, SEO and AI search, Google Ads, social media and AI agents.',
+    'Website design, web apps, SEO and AI search, Google Ads and social media for US businesses that need to get found, plus AI systems and RAG for teams already growing.',
   path: '/services',
 })
 

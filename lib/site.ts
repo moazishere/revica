@@ -16,10 +16,10 @@ export const site = {
   tagline: 'Built to be remembered.',
   /** The one-sentence entity statement. Keep it identical everywhere (site, Instagram bio, directories). */
   summary:
-    'Revica is a remote-first web design and growth marketing studio for small and medium-sized businesses in the United States.',
+    'Revica is a remote-first studio that builds websites, growth marketing and AI systems for businesses in the United States.',
   description:
-    'Revica designs and builds websites, web apps and business systems, then grows them with SEO, AI search optimization, Google Ads, social media and AI agents — one team, one plan, for small and medium-sized businesses across the United States.',
-  defaultTitle: 'Revica — Web Design, SEO & Growth Marketing for US Small Businesses',
+    'Businesses that need to get found get a website, SEO, Google Ads and a 90-day growth plan. Businesses that are already growing get AI systems: operations assistants, RAG (AI that answers from their own documents) and custom AI apps.',
+  defaultTitle: 'Revica — Web Design, SEO & AI Systems for US Businesses',
   areaServed: ['United States', 'Lebanon', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Jordan'],
   knowsAbout: [
     'Website design',
@@ -36,6 +36,10 @@ export const site = {
     'Social media marketing',
     'Online reviews',
     'AI agents',
+    'AI systems',
+    'Retrieval-augmented generation (RAG)',
+    'AI application development',
+    'Workflow automation',
     'Marketing automation',
   ],
 } as const
@@ -44,7 +48,7 @@ export const nav = [
   { href: '/work', label: 'Work' },
   { href: '/services', label: 'Services' },
   { href: '/growth-plan', label: 'Growth plan' },
-  { href: '/services/ai-agents', label: 'AI' },
+  { href: '/services/ai-systems', label: 'AI' },
   { href: '/about', label: 'About' },
 ] as const
 
@@ -52,6 +56,12 @@ export const auditMailto = `mailto:${site.email}?subject=${encodeURIComponent(
   'Free growth audit request',
 )}&body=${encodeURIComponent(
   'Hi Revica,\n\nBusiness name:\nWebsite (if any):\nCity / state:\nWhat I want more of (calls, bookings, orders, reviews):\n\nThanks!',
+)}`
+
+export const workflowMailto = `mailto:${site.email}?subject=${encodeURIComponent(
+  'One workflow: 15-minute call',
+)}&body=${encodeURIComponent(
+  'Hi Revica,\n\nCompany:\nThe workflow that costs us the most time:\nTools we use today:\nGood times for a 15-minute call:\n\nThanks!',
 )}`
 
 export const projectMailto = `mailto:${site.email}?subject=${encodeURIComponent('New project')}`

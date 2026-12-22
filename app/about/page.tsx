@@ -7,13 +7,13 @@ import { Breadcrumbs, Arrow } from '@/components/ui'
 export const metadata = pageMeta({
   title: 'About Revica — Online Web Design & Growth Studio',
   description:
-    'Revica is a remote-first web design and growth marketing studio for US small and medium-sized businesses. One team designs, builds and grows your website — from first call to monthly report.',
+    'Revica is a remote-first studio for US businesses. One team builds your website, growth marketing and AI systems — from first call to monthly report.',
   path: '/about',
 })
 
 const principles = [
   { title: 'Built from scratch', text: 'No recycled templates. Every site and system is designed for the business in front of us.' },
-  { title: 'One team, start to finish', text: 'The people who design your site are the people who run your SEO, ads and AI agents. Nothing gets lost in a handoff.' },
+  { title: 'One team, start to finish', text: 'The people who design your site are the people who run your SEO, ads and AI systems. Nothing gets lost in a handoff.' },
   { title: 'Numbers you can read', text: 'One plain-English report a month: calls, leads, rankings, reviews and spend. No vanity metrics.' },
   { title: 'Honest about time', text: 'Ads can move this month. SEO compounds over months. We tell you which is which before you spend a dollar.' },
 ]
@@ -55,7 +55,7 @@ export default function AboutPage() {
               Too many good businesses are hidden behind slow templates, PDF catalogs and Google profiles nobody finished. Their customers can’t find them, or find them and leave.
             </p>
             <p className="reveal">
-              We started Revica to give small and medium-sized businesses the kind of digital presence big brands take for granted — a site that is designed with care, built properly, found on Google and in AI answers, and looked after every month. We do it fully online, which keeps our team focused and our clients’ budgets on the work that matters.
+              We started Revica to give growing businesses the kind of digital presence big brands take for granted — a site that is designed with care, built properly, found on Google and in AI answers, and looked after every month. We do it fully online, which keeps our team focused and our clients’ budgets on the work that matters.
             </p>
           </div>
         </div>
